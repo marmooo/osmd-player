@@ -11,3 +11,12 @@ print.
 ```
 bash build.sh
 ```
+
+## Attribution
+
+Score rendering uses
+[OpenSheetMusicDisplay](https://github.com/opensheetmusicdisplay/opensheetmusicdisplay)
+(BSD-3-Clause).
+
+This project is not affiliated with or endorsed by the OpenSheetMusicDisplay
+project.
