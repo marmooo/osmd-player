@@ -28,7 +28,7 @@ const { OpenSheetMusicDisplay, TransposeCalculator } =
   osmdModule.OpenSheetMusicDisplay ? osmdModule : osmdModule.default;
 
 // ?q=<楽譜のURL> が付いていれば、音源・描画ライブラリの初期化と並行して、先に取りに行く
-const scoreUrl = new URLSearchParams(location.search).get("q");
+const scoreUrl = new URLSearchParams(location.search).get("mxl");
 let scoreRequest = null; // { url, promise }
 if (scoreUrl) {
   let promise;
