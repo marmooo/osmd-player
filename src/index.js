@@ -1832,6 +1832,7 @@ async function initApp() {
 
   // 2. Midy とプレイヤー (SoundFont は、ライブラリの既定を使う)
   midy = new Midy(audioContext);
+  midy.cacheMode = "chunk";
   setupPlayer();
   bindMidyEvents();
   loadingProgress.style.width = "35%";
