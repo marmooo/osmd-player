@@ -3,7 +3,7 @@ import { writeMidi } from "https://cdn.jsdelivr.net/npm/midi-file@1.2.4/+esm";
 import {
   strFromU8,
   unzipSync,
-} from "https://cdn.jsdelivr.net/npm/fflate@0.8.3/+esm";
+} from "https://cdn.jsdelivr.net/npm/fflate@0.8.4/+esm";
 import * as osmdModule from "https://cdn.jsdelivr.net/npm/opensheetmusicdisplay@3.0.0/+esm";
 import {
   Alert,
